@@ -12,7 +12,7 @@ I bridge the gap between **AI-speed** and **Enterprise-security**. My workflow f
 
 ---
 
-### 🏆 Featured Project: [InfoCampus ERP](https://github.com/ariinromeror/InfoCampus)
+### 🏆 Featured Project: [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp)
 *An institutional ecosystem for academic and financial management.*
 - **Evolution:** Successfully migrated from **Django** to **FastAPI** for high-concurrency async performance.
 - **Core:** RBAC Security, JWT Authentication, and Automated Financial Engine.
