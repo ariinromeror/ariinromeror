@@ -21,9 +21,15 @@ A full academic & financial management system for educational institutions.
 > Started with Django, migrated the entire backend to FastAPI with asyncpg.
 > Resolved production issues: pgbouncer compatibility, multi-worker migration locking, CORS, rate limiting.
 
-**[→ Live demo](https://ariinromeror-infocampus-erp.vercel.app/login) · [→ API docs](https://infocampus-backend.onrender.com/docs) · [→ Legacy Django version](https://github.com/ariinromeror/InfoCampus-Erp-Legacy)**
+<div align="center">
 
-> ⚠️ **Heads up:** Backend runs on Render's free tier — if it's been idle, the first request takes 15–30 seconds to wake up. After that it runs normally.
+**👉 [Live — ariinromeror-infocampus-erp.vercel.app/login](https://ariinromeror-infocampus-erp.vercel.app/login)**
+
+*Backend on Render free tier — first load after idle may take 15–30 seconds. That's normal, wait for it.*
+
+</div>
+
+[→ Repo](https://github.com/ariinromeror/infocampus-erp) · [→ API docs](https://infocampus-backend.onrender.com/docs) · [→ Legacy Django](https://github.com/ariinromeror/InfoCampus-Erp-Legacy)
 
 ---
 
