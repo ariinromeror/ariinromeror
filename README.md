@@ -1,59 +1,63 @@
-# 🚀 Arin Romero
-**AI-Driven Architect | Fullstack Developer | System Auditor**
+# Hi, I'm Arin Romero 👋
+
+I started programming in February 2025. No CS degree — just curiosity, discipline, and AI as a learning tool.
+
+In my first month I built and deployed a full-stack ERP to production. That's what I'm about.
+
+---
+
+## 🏗️ What I've built
+
+### [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp) — *live in production*
+
+A full academic & financial management system for educational institutions.
+
+- 6 independent role dashboards — Director, Coordinator, Professor, Student, Treasurer, Secretary
+- FastAPI async backend · React 19 · PostgreSQL · JWT + RBAC authentication
+- AI chatbot with real-time access to each user's own database context
+- Financial engine with mora rules, scholarships, payment plans, and PDF generation
+- Deployed on Render + Vercel + Supabase · Installable as PWA
+
+> Started with Django, migrated the entire backend to FastAPI with asyncpg.
+> Resolved production issues: pgbouncer compatibility, multi-worker migration locking, CORS, rate limiting.
+
+**[→ Live demo](https://ariinromeror-infocampus-erp.vercel.app/login) · [→ API docs](https://infocampus-backend.onrender.com/docs) · [→ Legacy Django version](https://github.com/ariinromeror/InfoCampus-Erp-Legacy)**
+
+> ⚠️ **Heads up:** Backend runs on Render's free tier — if it's been idle, the first request takes 15–30 seconds to wake up. After that it runs normally.
+
+---
+
+## 🛠️ Stack
+
+| | |
+|--|--|
+| **Backend** | Python · FastAPI · Django |
+| **Frontend** | React 19 · Vite · Tailwind CSS |
+| **Database** | PostgreSQL · asyncpg · Supabase |
+| **Auth** | JWT · RBAC · bcrypt |
+| **Deployment** | Render · Vercel · Gunicorn |
+
+---
+
+## 📍 Right now
+
+- 🌱 Building my second project
+- 📖 Going deeper into testing, clean architecture, and system design
+- 🎯 Looking for my first developer role
+
+---
+
+## 📫 Let's connect
+
+<a href="mailto:ariin.romeror@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/arin-romero-606661129">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+---
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3670A0&center=true&vCenter=true&width=500&lines=High-Efficiency+AI+Orchestration;System+Auditing+%26+Security;FastAPI+%2B+Django+%2B+React+19" alt="Typing SVG" />
-</div>
-
----
-
-### 🧠 The Methodology: "The Auditor's Path"
-I bridge the gap between **AI-speed** and **Enterprise-security**. My workflow focuses on leveraging AI for rapid prototyping while strictly deconstructing and auditing every line to ensure architectural integrity, performance, and the "why" behind the logic.
-
----
-
-### 🏆 Featured Project: [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp)
-*An institutional ecosystem for academic and financial management.*
-- **Evolution:** Successfully migrated from **Django** to **FastAPI** for high-concurrency async performance.
-- **Core:** RBAC Security, JWT Authentication, and Automated Financial Engine.
-- **Intelligence:** Role-based AI context integration using **Groq (Llama 3.3)**.
-
----
-
-### 🛠️ Strategic Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/-FastAPI-05998b?style=flat-square&logo=fastapi&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/-Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind_4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Security** | `RBAC Architecture` • `JWT Tokens` • `API Hardening` • `Data Integrity` |
-| **Workflow** | `AI Orchestration` • `System Auditing` • `Agile MVP Development` |
-
----
-
-### 📊 Skill Proficiency
-<div align="center">
-  <img src="https://img.shields.io/badge/FastAPI-05998b?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</div>
-
----
-
-### 📫 Contact Me
-<div align="left">
-  <a href="mailto:ariin.romeror@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/tu-usuario">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ariinromeror&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ariinromeror&show_icons=true&theme=tokyonight&hide_border=true" />
 </div>
