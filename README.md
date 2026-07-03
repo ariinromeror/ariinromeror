@@ -1,8 +1,8 @@
 # Hi, I'm Arin Romero 👋
 
-I started programming in February 2025. No CS degree — just curiosity, discipline, and AI as a learning tool.
+Full-Stack Developer focused on building robust, production-ready software solutions. Driven by architectural discipline, clean code, and solving complex business logic.
 
-In a few months I went from zero to building and deploying two full-stack production ERPs. That's what I'm about.
+I specialize in developing high-availability systems, multi-tenant architectures, and secure financial/fiscal integrations.
 
 ---
 
@@ -11,12 +11,10 @@ In a few months I went from zero to building and deploying two full-stack produc
 ### [HorecaSO ERP](https://github.com/ariinromeror/horecaso) — *live in production*
 A full-stack multi-tenant SaaS ERP for the Spanish hospitality industry (restaurants & bars).
 
-- POS + Kitchen Display System + table map with split billing
-- **Verifactu** — Spain's anti-fraud tax engine, SHA-256 hash-chained fiscal records, atomic with every payment
-- Multi-tenant architecture — 8 independent roles, strict row-level isolation by `tenant_id`
-- Inventory with FIFO costing, recipe/food-cost engine, Spanish payroll (SS/IRPF)
-- AI invoice scanning (Groq Vision) + ML waste forecasting
-- 122 backend files · 39 API routers · 42 PostgreSQL tables · deployed on Render + Vercel + Supabase
+- **Verifactu Engine** — Spain's anti-fraud tax regulations, SHA-256 hash-chained fiscal records, atomic with every payment.
+- **Multi-tenant Architecture** — 8 independent roles with strict row-level isolation by `tenant_id`.
+- **Advanced Core** — POS + Kitchen Display System, table map with split billing, inventory with FIFO costing, and Spanish payroll (SS/IRPF).
+- **Scale** — 122 backend files · 39 API routers · 42 PostgreSQL tables · deployed on Render + Vercel + Supabase.
 
 **👉 [Live demo](https://horeca-so.vercel.app/login)** — one-click role access, no credentials needed
 [→ Repo](https://github.com/ariinromeror/horecaso) · [→ Technical docs](docs/REFERENCIA_TECNICA.md)
@@ -26,11 +24,10 @@ A full-stack multi-tenant SaaS ERP for the Spanish hospitality industry (restaur
 ### [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp) — *live in production*
 A full academic & financial management system for educational institutions.
 
-- 6 independent role dashboards — Director, Coordinator, Professor, Student, Treasurer, Secretary
-- FastAPI async backend · React 19 · PostgreSQL · JWT + RBAC authentication
-- AI chatbot with real-time access to each user's own database context
-- Financial engine with mora rules, scholarships, payment plans, and PDF generation
-- Started with Django, migrated the entire backend to FastAPI with asyncpg
+- **Role-Based Access Control** — 6 independent functional dashboards (Director, Coordinator, Professor, Student, Treasurer, Secretary).
+- **Financial Engine** — Automated mora rules, scholarships, custom payment plans, and programmatic PDF generation.
+- **Robust Integration** — Deployed with FastAPI async backend, React 19, PostgreSQL, and contextual data assistant.
+- **Migration Experience** — Successfully migrated the entire monolithic backend from Django to async FastAPI with asyncpg.
 
 **👉 [Live demo](https://ariinromeror-infocampus-erp.vercel.app/login)**
 *Backend on Render free tier — first load after idle may take 15–30 seconds.*
@@ -46,17 +43,16 @@ A full academic & financial management system for educational institutions.
 | **Backend** | Python · FastAPI · Django · asyncpg |
 | **Frontend** | React 19 · Vite · Tailwind CSS |
 | **Database** | PostgreSQL · Supabase |
-| **Auth** | JWT · RBAC · bcrypt |
-| **AI** | Groq API (chat + vision) |
+| **Auth & Security** | JWT · RBAC · bcrypt |
 | **Deployment** | Render · Vercel · Gunicorn |
 
 ---
 
 ## 📍 Right now
 
-- 🏗️ Building my third project
-- 📖 Going deeper into testing, clean architecture, and system design
-- 🎯 Looking for my first developer role
+- 🏗️ Engineering a third production-grade platform.
+- 📖 Deepening expertise in Clean Architecture, advanced System Design, and automated testing.
+- 🎯 Open to my first professional developer role.
 
 ---
 
