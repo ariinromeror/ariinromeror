@@ -8,20 +8,20 @@ I specialize in developing high-availability systems, multi-tenant architectures
 
 ## 🏗️ What I've built
 
-### [HorecaSO ERP](https://github.com/ariinromeror/horecaso) — *live in production*
+### [HorecaSO ERP](https://github.com/ariinromeror/horecaso) — *personal project, deployed*
 A full-stack multi-tenant SaaS ERP for the Spanish hospitality industry (restaurants & bars).
 
-- **Verifactu Engine** — Spain's anti-fraud tax regulations, SHA-256 hash-chained fiscal records, atomic with every payment.
+- **Verifactu-oriented fiscal records** — internal SHA-256 hash-chained record written in the same transaction as each payment (no AEAT submission; hash format pending validation).
 - **Multi-tenant Architecture** — 8 independent roles with strict row-level isolation by `tenant_id`.
 - **Advanced Core** — POS + Kitchen Display System, table map with split billing, inventory with FIFO costing, and Spanish payroll (SS/IRPF).
-- **Scale** — 122 backend files · 39 API routers · 42 PostgreSQL tables · deployed on Render + Vercel + Supabase.
+- **Scale** — 134 backend Python files · 165 REST endpoints · 45 PostgreSQL tables · 172 pytest test functions · deployed on Render + Vercel + Supabase.
 
 **👉 [Live demo](https://horeca-so.vercel.app/login)** — one-click role access, no credentials needed
 [→ Repo](https://github.com/ariinromeror/horecaso) · [→ Technical docs](docs/REFERENCIA_TECNICA.md)
 
 ---
 
-### [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp) — *live in production*
+### [InfoCampus ERP](https://github.com/ariinromeror/infocampus-erp) — *personal project, deployed*
 A full academic & financial management system for educational institutions.
 
 - **Role-Based Access Control** — 6 independent functional dashboards (Director, Coordinator, Professor, Student, Treasurer, Secretary).
@@ -40,7 +40,7 @@ A full academic & financial management system for educational institutions.
 
 | | |
 |--|--|
-| **Backend** | Python · FastAPI · Django · asyncpg |
+| **Backend** | Python · FastAPI · asyncpg · pytest (Django: earlier version) |
 | **Frontend** | React 19 · Vite · Tailwind CSS |
 | **Database** | PostgreSQL · Supabase |
 | **Auth & Security** | JWT · RBAC · bcrypt |
@@ -50,9 +50,9 @@ A full academic & financial management system for educational institutions.
 
 ## 📍 Right now
 
-- 🏗️ Engineering a third production-grade platform.
+- 🏗️ Building a multi-tenant platform in TypeScript (Cloudflare Workers, Supabase RLS, CI with GitHub Actions); private for now.
 - 📖 Deepening expertise in Clean Architecture, advanced System Design, and automated testing.
-- 🎯 Open to my first professional developer role.
+- 🎯 Open to developer roles (Python/FastAPI, full stack) in Spain.
 
 ---
 
